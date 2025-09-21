@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <link rel="stylesheet" href="src/style.css">
+    
+    <title>Meu Tamagotchi</title>
+</head>
+<body>
+
+    <div class="stats">
+        <p class="fome">Fome: <span class="fome--value"></span>/100</p>
+        <p class="felicidade">Felicidade: <span class="felicidade--value"></span>/100</p>
+        <p class="energia">Energia: <span class="energia--value"></span>/100</p>
+    </div>
+
+    <canvas width="600px" height="600px"></canvas>
+
+    <div class="acoes">
+        <button id="btn-alimentar">Alimentar</button>
+        <button id="btn-brincar">Brincar</button>
+        <button id="btn-dormir">Dormir</button>
+    </div>
+    
+    <script type="module" src="src/index.js"></script>
+</body>
+</html>

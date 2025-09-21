@@ -1,0 +1,57 @@
+@import url('https://fonts.googleapis.com/css2?family=Sour+Gummy:ital,wght@0,100..900;1,100..900&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: #f5d9ff;
+    font-family: "Sour Gummy", sans-serif;
+    display: flex;
+    min-height: 100vh;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+}
+
+canvas {
+    background-color: #fef0b3;
+}
+
+.stats {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    width: 600px;
+    font-size: 20px;
+    font-weight: 600;
+    color: #af86b2;
+    margin-bottom: 20px;
+}
+
+.acoes {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    margin-top: 20px;
+    width: 600px;
+}
+
+button {
+    font-family: "Sour Gummy", sans-serif;
+    font-size: 40px;
+    font-weight: bolder;
+    border: none;
+    background-color: transparent;
+    color:#af86b2;
+    padding: 10px 0px;
+    border-radius: 20px;
+    transition: transform 0.3 ease;
+}
+
+button:hover{
+    color: #96a0ff;
+    transform: scale(1.1);
+}
